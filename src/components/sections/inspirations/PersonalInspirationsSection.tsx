@@ -2,7 +2,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import JetexTitle from "@/components/kit/JetexTitle";
-import { Landmark, Trees, GraduationCap, HeartHandshake } from "lucide-react";
+import { Landmark, Trees, GraduationCap, HeartHandshake, Award, Users } from "lucide-react";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -21,6 +21,20 @@ const inspirations = [
     title: "Sardar Vallabhbhai Patel",
     description: "Deep reverence for the Iron Man of India, national integration, and timeless Indian leadership. Primary inspiration behind the upcoming book 'Statue of Unity'.",
     accentColor: "border-amber-500/40 text-amber-400 bg-amber-500/10",
+  },
+  {
+    icon: Award,
+    category: "Favourite Teacher & Guide",
+    title: "Mr Yuvraj Singh",
+    description: "SST Teacher, Gurukripa Public School, Baori — whom Amit respectfully calls the “SST God of Gurukripa.”",
+    accentColor: "border-sky-500/40 text-sky-400 bg-sky-500/10",
+  },
+  {
+    icon: Users,
+    category: "Favourite Friend",
+    title: "Chaitanya Jaat",
+    description: "Favourite friend, considered a brother by Amit.",
+    accentColor: "border-rose-500/40 text-rose-400 bg-rose-500/10",
   },
   {
     icon: Trees,
@@ -48,7 +62,7 @@ const inspirations = [
 export default function PersonalInspirationsSection({
   heavyTitle = "PERSONAL",
   serifTitle = "Inspirations & Pillars",
-  description = "The foundational principles, national icons, and natural beauty that ignite Amit Kilaniya's speeches and literature.",
+  description = "The foundational principles, mentor guides, close companions, and national icons that ignite Amit Kilaniya's speeches and literature.",
   ariaLabel = "Personal inspirations section",
   className,
 }: PersonalInspirationsSectionProps) {
@@ -70,8 +84,8 @@ export default function PersonalInspirationsSection({
           )}
         </div>
 
-        {/* Inspirations Grid (No fake person pictures!) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-[clamp(1rem,2vw,1.75rem)]">
+        {/* Inspirations Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[clamp(1rem,2vw,1.75rem)]">
           {inspirations.map((item, index) => {
             const IconComponent = item.icon;
             return (
