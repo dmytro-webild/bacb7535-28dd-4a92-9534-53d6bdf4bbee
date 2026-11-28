@@ -6,6 +6,7 @@ import JetexTitle from "@/components/kit/JetexTitle";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
 import CharacterStaggerButton from "@/components/library/osmo/buttons/CharacterStaggerButton";
 import { MotionMedia } from "@/components/kit/Media";
+import AnimatedHeroBook from "@/components/kit/AnimatedHeroBook";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -19,6 +20,7 @@ type HeroShrinkSignedCardProps = {
   secondaryButton?: HeroButton;
   imageSrc?: string;
   imageAlt?: string;
+  showAnimatedBook?: boolean;
   marquee?: string[];
   signaturePaths?: string[];
   introDelay?: number;
@@ -64,8 +66,9 @@ const HeroShrinkSignedCard = ({
   serifTitle = "Writer, Speaker & Student from Sikar, Rajasthan",
   primaryButton = { text: "Business enquiries", href: "#contact" },
   secondaryButton,
-  imageSrc = "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  imageSrc,
   imageAlt = "Portrait of the founder",
+  showAnimatedBook = true,
   marquee = ["For others, service is a challenge", "For us, it is a promise we keep"],
   signaturePaths = DEFAULT_SIGNATURE,
   introDelay = 0,
@@ -120,16 +123,24 @@ const HeroShrinkSignedCard = ({
           </motion.div>
         )}
 
-        <motion.div style={{ scale, clipPath: clip }} className="absolute inset-0 z-10 origin-center overflow-hidden will-change-transform">
-          <MotionMedia
-            src={imageSrc}
-            alt={imageAlt}
-            decoding="async"
-            initial={reduce ? false : { scale: 1.06 }}
-            animate={{ scale: 1 }}
-            transition={{ duration: 1.6, ease: EXPO_OUT, delay: introDelay }}
-            className="absolute inset-0 size-full object-cover object-[50%_30%]"
-          />
+        <motion.div style={{ scale, clipPath: clip }} className="absolute inset-0 z-10 origin-center overflow-hidden bg-background/80 will-change-transform">
+          {showAnimatedBook ? (
+            <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-b from-background via-background/90 to-background">
+              <div className="relative h-full w-full max-w-[640px] max-h-[640px] mx-auto p-4">
+                <AnimatedHeroBook className="h-full w-full" />
+              </div>
+            </div>
+          ) : imageSrc ? (
+            <MotionMedia
+              src={imageSrc}
+              alt={imageAlt}
+              decoding="async"
+              initial={reduce ? false : { scale: 1.06 }}
+              animate={{ scale: 1 }}
+              transition={{ duration: 1.6, ease: EXPO_OUT, delay: introDelay }}
+              className="absolute inset-0 size-full object-cover object-[50%_30%]"
+            />
+          ) : null}
           <motion.div aria-hidden="true" style={{ opacity: shade }} className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-black/10" />
           {signaturePaths.length > 0 && (
             <svg aria-hidden="true" viewBox="0 0 400 120" fill="none" className="absolute left-1/2 top-1/2 w-[84%] -translate-x-1/2 -translate-y-1/2 text-white">

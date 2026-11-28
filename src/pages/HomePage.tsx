@@ -1,7 +1,7 @@
 import HeroShrinkSignedCard from "@/components/sections/hero/HeroShrinkSignedCard";
 import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceStatement";
-import GallerySidewaysColourRun from "@/components/sections/gallery/GallerySidewaysColourRun";
-import TeamChamferTiles from "@/components/sections/team/TeamChamferTiles";
+import BooksSection from "@/components/sections/books/BooksSection";
+import PersonalInspirationsSection from "@/components/sections/inspirations/PersonalInspirationsSection";
 import ProcessTwoVoiceSteps from "@/components/sections/features/ProcessTwoVoiceSteps";
 import TestimonialFanStack from "@/components/sections/testimonial/TestimonialFanStack";
 import ContactFormPortrait from "@/components/sections/contact/ContactFormPortrait";
@@ -20,6 +20,7 @@ export default function HomePage() {
         onComplete={() => {}}
       />
 
+      {/* 1. HERO SECTION: 3D Animated Book on 1st Page */}
       <div id="hero" data-webild-section="HeroShrinkSignedCard" data-webild-section-id="HeroShrinkSignedCard-1" data-section="hero" data-scene>
         <HeroShrinkSignedCard
           introDelay={2.6}
@@ -32,10 +33,9 @@ export default function HomePage() {
           }}
           secondaryButton={{
             text: "Discover My Books",
-            href: "#gallery"
+            href: "#books"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=2"
-          imageAlt="Portrait of Amit Kilaniya"
+          showAnimatedBook={true}
           marquee={[
             "Do good and have good in your life",
             "Beneath the Breath of Earth & Statue of Unity"
@@ -43,115 +43,45 @@ export default function HomePage() {
         />
       </div>
 
+      {/* 2. ABOUT SECTION: Author Portrait Image on 2nd Page */}
       <div id="about" data-webild-section="AboutTwoVoiceStatement" data-webild-section-id="AboutTwoVoiceStatement-1" data-section="about">
         <AboutTwoVoiceStatement
           monogram="AK"
-          label="Roots & Life Philosophy"
-          text="Do good and have good in your life. Every speech, debate, and book honors India's deep heritage and nature."
+          label="About the Author"
+          text="Do good and have good in your life."
           serifWords={[
             "good",
-            "heritage",
-            "nature"
+            "life"
           ]}
+          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=2"
+          imageAlt="Portrait of author Amit Kilaniya"
+          authorName="Amit Kilaniya"
+          role="Author · Student · Anchor · Debater"
+          bio="Amit Kilaniya is an emerging author, public speaker, anchor, and debater from Sikar, Rajasthan. Passionate about literature, nature, and Indian national heritage, his writing reflects deep reverence for the natural world and national icons like Sardar Vallabhbhai Patel."
+          location="Sikar, Rajasthan, India"
         />
       </div>
 
-      <div id="gallery" data-webild-section="GallerySidewaysColourRun" data-webild-section-id="GallerySidewaysColourRun-1" data-section="gallery" data-scene data-gallery>
-        <GallerySidewaysColourRun
-          statement="Literary works, stage anchoring, and milestone debates from Sikar to global forums."
-          statementEmphasis={[
-            "Literary",
-            "anchoring",
-            "debates"
-          ]}
-          items={[
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/books-arrangement-top-view_23-2148898288.jpg",
-              imageAlt: "Beneath the Breath of Earth book cover",
-              caption: "2025 · Beneath the Breath of Earth (Published on Bookalooza)",
-              orientation: "portrait"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-traditional-golden-indian-saber_8353-9957.jpg?_wi=1",
-              imageAlt: "Statue of Unity tribute book cover",
-              caption: "Coming 2027 · Statue of Unity (Tribute to Sardar Vallabhbhai Patel)",
-              orientation: "landscape"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-stack-library-books_23-2147846044.jpg",
-              imageAlt: "Matrix High School anchoring",
-              caption: "Matrix High School, Sikar · Stage Anchoring & Debates",
-              orientation: "portrait"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-books-arranged-table_1252-748.jpg?_wi=1",
-              imageAlt: "Gurukripa Public School",
-              caption: "Gurukripa Public School, Baori · Academic & Oratory Foundations",
-              orientation: "landscape"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/overhead-view-fern-leaves-camera-spiral-notebook-pen-turquoise-wooden-background_23-2147916238.jpg?_wi=1",
-              imageAlt: "Nature and Heritage Essays",
-              caption: "Sikar, Rajasthan · Literature & Environmental Writings",
-              orientation: "portrait"
-            }
-          ]}
+      {/* 3. DEDICATED BOOKS SECTION */}
+      <div id="books" data-webild-section="BooksSection" data-webild-section-id="BooksSection-1" data-section="books">
+        <BooksSection
+          heavyTitle="DEDICATED"
+          serifTitle="Books & Publications"
+          description="Explore published literature and upcoming manuscripts by Amit Kilaniya."
         />
       </div>
 
-      <div id="team" data-webild-section="TeamChamferTiles" data-webild-section-id="TeamChamferTiles-1" data-section="team">
-        <TeamChamferTiles
+      {/* 4. SEPARATE PERSONAL INSPIRATIONS SECTION */}
+      <div id="inspirations" data-webild-section="PersonalInspirationsSection" data-webild-section-id="PersonalInspirationsSection-1" data-section="inspirations">
+        <PersonalInspirationsSection
           heavyTitle="PERSONAL"
           serifTitle="Inspirations & Pillars"
-          description="Core inspirations, literature student reviewers, and academic pillars shaping Amit Kilaniya's journey."
-          items={[
-            {
-              name: "Amit Kilaniya",
-              role: "Author, Anchor & Debater",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=3",
-              imageAlt: "Portrait of Amit Kilaniya"
-            },
-            {
-              name: "Sanaya Choudhary",
-              role: "Literature Student & Reviewer",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-confident-woman-studio_23-2148410905.jpg?_wi=1",
-              imageAlt: "Sanaya Choudhary literature student"
-            },
-            {
-              name: "Armaan Kansana",
-              role: "Literature Student & Reviewer",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-man-with-beard-round-glasses_273609-6203.jpg?_wi=1",
-              imageAlt: "Armaan Kansana literature student"
-            },
-            {
-              name: "Sardar Vallabhbhai Patel",
-              role: "Inspiration for 'Statue of Unity'",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-traditional-golden-indian-saber_8353-9957.jpg?_wi=2",
-              imageAlt: "Indian National Heritage inspiration"
-            },
-            {
-              name: "Nature & Environment",
-              role: "Inspiration for 'Beneath Breath of Earth'",
-              imageSrc: "https://img.b2bpic.net/free-photo/overhead-view-fern-leaves-camera-spiral-notebook-pen-turquoise-wooden-background_23-2147916238.jpg?_wi=2",
-              imageAlt: "Nature inspiration"
-            },
-            {
-              name: "Matrix High School",
-              role: "Present School · Sikar",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-laptop-notebook-arrangement_23-2149321566.jpg",
-              imageAlt: "Matrix High School Sikar"
-            },
-            {
-              name: "Gurukripa Public School",
-              role: "Baori, near Reengus, Sikar",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-books-arranged-table_1252-748.jpg?_wi=2",
-              imageAlt: "Gurukripa Public School"
-            }
-          ]}
+          description="Core inspirations, national heritage, and academic pillars shaping Amit Kilaniya's journey."
         />
       </div>
 
-      <div id="process-two-voice-steps" data-webild-section="ProcessTwoVoiceSteps" data-webild-section-id="ProcessTwoVoiceSteps-1" data-section="process-two-voice-steps">
+      {/* 5. CREATIVE JOURNEY PROCESS */}
+      <div id="process" data-webild-section="ProcessTwoVoiceSteps" data-webild-section-id="ProcessTwoVoiceSteps-1" data-section="process">
         <ProcessTwoVoiceSteps
           title="Creative"
           serifTitle="Journey"
@@ -177,38 +107,29 @@ export default function HomePage() {
         />
       </div>
 
+      {/* 6. TESTIMONIALS / REVIEWS: Only Sanaya Choudhary & Armaan Kansana with NO pictures */}
       <div id="testimonial" data-webild-section="TestimonialFanStack" data-webild-section-id="TestimonialFanStack-1" data-section="testimonial">
         <TestimonialFanStack
-          monogram="Amit Kilaniya"
-          heavyTitle="REVIEWS"
-          serifTitle="& Reflections"
+          monogram="AK"
+          heavyTitle="READER & STUDENT"
+          serifTitle="Reviews & Reflections"
           items={[
             {
               quote: "Beneath the Breath of Earth vividly captures nature's beauty and urges us to protect the natural world. Amit's writing is authentic and deeply moving.",
               name: "Sanaya Choudhary",
-              role: "Literature Student",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-confident-woman-studio_23-2148410905.jpg?_wi=2",
-              imageAlt: "Sanaya Choudhary portrait"
+              role: "Literature Student"
             },
             {
               quote: "Amit's dedication to Indian national heritage and Sardar Vallabhbhai Patel's legacy shines through his oratorical speeches and upcoming book Statue of Unity.",
               name: "Armaan Kansana",
-              role: "Literature Student",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-man-with-beard-round-glasses_273609-6203.jpg?_wi=2",
-              imageAlt: "Armaan Kansana portrait"
-            },
-            {
-              quote: "Do good and have good in your life. A simple motto that guides every book, speech, and debate.",
-              name: "Amit Kilaniya",
-              role: "Author & Debater",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=4",
-              imageAlt: "Amit Kilaniya portrait"
+              role: "Literature Student"
             }
           ]}
         />
       </div>
 
-      <div id="contact-form-portrait" data-webild-section="ContactFormPortrait" data-webild-section-id="ContactFormPortrait-1" data-section="contact-form-portrait">
+      {/* 7. CONTACT SECTION */}
+      <div id="contact" data-webild-section="ContactFormPortrait" data-webild-section-id="ContactFormPortrait-1" data-section="contact">
         <ContactFormPortrait
           heavyTitle="REACH OUT"
           serifTitle="To Amit Kilaniya"
