@@ -34,7 +34,7 @@ export default function HomePage() {
             text: "Discover My Books",
             href: "#gallery"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=2"
           imageAlt="Portrait of Amit Kilaniya"
           marquee={[
             "Do good and have good in your life",
@@ -72,7 +72,7 @@ export default function HomePage() {
               orientation: "portrait"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-traditional-golden-indian-saber_8353-9957.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-traditional-golden-indian-saber_8353-9957.jpg?_wi=1",
               imageAlt: "Statue of Unity tribute book cover",
               caption: "Coming 2027 · Statue of Unity (Tribute to Sardar Vallabhbhai Patel)",
               orientation: "landscape"
@@ -84,13 +84,13 @@ export default function HomePage() {
               orientation: "portrait"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-books-arranged-table_1252-748.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-books-arranged-table_1252-748.jpg?_wi=1",
               imageAlt: "Gurukripa Public School",
               caption: "Gurukripa Public School, Baori · Academic & Oratory Foundations",
               orientation: "landscape"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/overhead-view-fern-leaves-camera-spiral-notebook-pen-turquoise-wooden-background_23-2147916238.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/overhead-view-fern-leaves-camera-spiral-notebook-pen-turquoise-wooden-background_23-2147916238.jpg?_wi=1",
               imageAlt: "Nature and Heritage Essays",
               caption: "Sikar, Rajasthan · Literature & Environmental Writings",
               orientation: "portrait"
@@ -108,31 +108,31 @@ export default function HomePage() {
             {
               name: "Amit Kilaniya",
               role: "Author, Anchor & Debater",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=3",
               imageAlt: "Portrait of Amit Kilaniya"
             },
             {
               name: "Sanaya Choudhary",
               role: "Literature Student & Reviewer",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-confident-woman-studio_23-2148410905.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-confident-woman-studio_23-2148410905.jpg?_wi=1",
               imageAlt: "Sanaya Choudhary literature student"
             },
             {
               name: "Armaan Kansana",
               role: "Literature Student & Reviewer",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-man-with-beard-round-glasses_273609-6203.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/young-man-with-beard-round-glasses_273609-6203.jpg?_wi=1",
               imageAlt: "Armaan Kansana literature student"
             },
             {
               name: "Sardar Vallabhbhai Patel",
               role: "Inspiration for 'Statue of Unity'",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-traditional-golden-indian-saber_8353-9957.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-traditional-golden-indian-saber_8353-9957.jpg?_wi=2",
               imageAlt: "Indian National Heritage inspiration"
             },
             {
               name: "Nature & Environment",
               role: "Inspiration for 'Beneath Breath of Earth'",
-              imageSrc: "https://img.b2bpic.net/free-photo/overhead-view-fern-leaves-camera-spiral-notebook-pen-turquoise-wooden-background_23-2147916238.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/overhead-view-fern-leaves-camera-spiral-notebook-pen-turquoise-wooden-background_23-2147916238.jpg?_wi=2",
               imageAlt: "Nature inspiration"
             },
             {
@@ -144,7 +144,7 @@ export default function HomePage() {
             {
               name: "Gurukripa Public School",
               role: "Baori, near Reengus, Sikar",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-books-arranged-table_1252-748.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-books-arranged-table_1252-748.jpg?_wi=2",
               imageAlt: "Gurukripa Public School"
             }
           ]}
@@ -187,21 +187,21 @@ export default function HomePage() {
               quote: "Beneath the Breath of Earth vividly captures nature's beauty and urges us to protect the natural world. Amit's writing is authentic and deeply moving.",
               name: "Sanaya Choudhary",
               role: "Literature Student",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-confident-woman-studio_23-2148410905.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/front-view-confident-woman-studio_23-2148410905.jpg?_wi=2",
               imageAlt: "Sanaya Choudhary portrait"
             },
             {
               quote: "Amit's dedication to Indian national heritage and Sardar Vallabhbhai Patel's legacy shines through his oratorical speeches and upcoming book Statue of Unity.",
               name: "Armaan Kansana",
               role: "Literature Student",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-man-with-beard-round-glasses_273609-6203.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/young-man-with-beard-round-glasses_273609-6203.jpg?_wi=2",
               imageAlt: "Armaan Kansana portrait"
             },
             {
               quote: "Do good and have good in your life. A simple motto that guides every book, speech, and debate.",
               name: "Amit Kilaniya",
               role: "Author & Debater",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=4",
               imageAlt: "Amit Kilaniya portrait"
             }
           ]}
@@ -241,7 +241,7 @@ export default function HomePage() {
           ]}
           submitText="Send Message"
           successText="Thank you. Your message has been sent successfully."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=5"
           imageAlt="Portrait of Amit Kilaniya"
           name="Amit Kilaniya"
           role="Author, Student, Anchor & Debater"
