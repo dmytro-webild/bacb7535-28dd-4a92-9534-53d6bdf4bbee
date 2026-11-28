@@ -19,20 +19,24 @@ export default function Layout() {
             },
             {
               name: "Books",
-              href: "#gallery"
+              href: "#books"
             },
             {
-              name: "Focus Areas",
-              href: "#team"
+              name: "Inspirations",
+              href: "#inspirations"
+            },
+            {
+              name: "Reviews",
+              href: "#testimonial"
             },
             {
               name: "Contact",
-              href: "#contact-form-portrait"
+              href: "#contact"
             }
           ]}
           primaryButton={{
             text: "Send Enquiry",
-            href: "#contact-form-portrait"
+            href: "#contact"
           }}
           contact={[
             {
@@ -70,12 +74,20 @@ export default function Layout() {
               href: "#about"
             },
             {
-              label: "Focus areas",
-              href: "#team"
+              label: "Books",
+              href: "#books"
+            },
+            {
+              label: "Inspirations",
+              href: "#inspirations"
+            },
+            {
+              label: "Reviews",
+              href: "#testimonial"
             },
             {
               label: "Contact",
-              href: "#contact-form-portrait"
+              href: "#contact"
             }
           ]}
           socialsTitle="Connect"
