@@ -57,7 +57,7 @@ export default function Layout() {
         <FooterTabPanel
           titleHeavy="Amit"
           titleSerif="Kilaniya."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=1"
           imageAlt="Portrait of author and debater Amit Kilaniya"
           pagesTitle="Navigation"
           pages={[
