@@ -13,7 +13,7 @@ export default function Layout() {
           titleSerif="Kilaniya."
           imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=1"
           imageAlt="Portrait of author and debater Amit Kilaniya"
-          pagesTitle="16 year old Author and Enthusiast,  "
+          pagesTitle="16 year old Author and Enthusiast"
           pages={[
             {
               label: "",
