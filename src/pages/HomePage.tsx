@@ -1,10 +1,10 @@
 import HeroShrinkSignedCard from "@/components/sections/hero/HeroShrinkSignedCard";
 import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceStatement";
+import LifePhilosophySection from "@/components/sections/about/LifePhilosophySection";
 import BooksSection from "@/components/sections/books/BooksSection";
 import PersonalInspirationsSection from "@/components/sections/inspirations/PersonalInspirationsSection";
 import ProcessTwoVoiceSteps from "@/components/sections/features/ProcessTwoVoiceSteps";
 import TestimonialFanStack from "@/components/sections/testimonial/TestimonialFanStack";
-import ContactFormPortrait from "@/components/sections/contact/ContactFormPortrait";
 import ContourLinesBackground from "@/components/backgrounds/ContourLinesBackground";
 import LoaderMonogramDraw from "@/components/loaders/LoaderMonogramDraw";
 
@@ -62,7 +62,17 @@ export default function HomePage() {
         />
       </div>
 
-      {/* 3. DEDICATED BOOKS SECTION */}
+      {/* 3. ANIMATED LIFE PHILOSOPHY DISPLAY */}
+      <div id="philosophy" data-webild-section="LifePhilosophySection" data-webild-section-id="LifePhilosophySection-1" data-section="philosophy">
+        <LifePhilosophySection
+          heavyTitle="LIFE"
+          serifTitle="Philosophy & Core Motto"
+          motto="Do good and have good in your life"
+          description="The guiding ethical principle anchoring Amit Kilaniya's literature, public speaking, stage anchoring, and academic pursuits."
+        />
+      </div>
+
+      {/* 4. DEDICATED BOOKS SECTION */}
       <div id="books" data-webild-section="BooksSection" data-webild-section-id="BooksSection-1" data-section="books">
         <BooksSection
           heavyTitle="DEDICATED"
@@ -71,7 +81,7 @@ export default function HomePage() {
         />
       </div>
 
-      {/* 4. SEPARATE PERSONAL INSPIRATIONS SECTION */}
+      {/* 5. SEPARATE PERSONAL INSPIRATIONS SECTION */}
       <div id="inspirations" data-webild-section="PersonalInspirationsSection" data-webild-section-id="PersonalInspirationsSection-1" data-section="inspirations">
         <PersonalInspirationsSection
           heavyTitle="PERSONAL"
@@ -80,7 +90,7 @@ export default function HomePage() {
         />
       </div>
 
-      {/* 5. CREATIVE JOURNEY PROCESS */}
+      {/* 6. CREATIVE JOURNEY PROCESS */}
       <div id="process" data-webild-section="ProcessTwoVoiceSteps" data-webild-section-id="ProcessTwoVoiceSteps-1" data-section="process">
         <ProcessTwoVoiceSteps
           title="Creative"
@@ -107,7 +117,7 @@ export default function HomePage() {
         />
       </div>
 
-      {/* 6. TESTIMONIALS / REVIEWS: Only Sanaya Choudhary & Armaan Kansana with NO pictures */}
+      {/* 7. TESTIMONIALS / REVIEWS: Only Sanaya Choudhary & Armaan Kansana with NO pictures */}
       <div id="testimonial" data-webild-section="TestimonialFanStack" data-webild-section-id="TestimonialFanStack-1" data-section="testimonial">
         <TestimonialFanStack
           monogram="AK"
@@ -125,47 +135,6 @@ export default function HomePage() {
               role: "Literature Student"
             }
           ]}
-        />
-      </div>
-
-      {/* 7. CONTACT SECTION */}
-      <div id="contact" data-webild-section="ContactFormPortrait" data-webild-section-id="ContactFormPortrait-1" data-section="contact">
-        <ContactFormPortrait
-          heavyTitle="REACH OUT"
-          serifTitle="To Amit Kilaniya"
-          description="Get in touch for stage anchoring, debate invitations, literary discussions, or book enquiries."
-          fields={[
-            {
-              name: "name",
-              label: "Full Name",
-              type: "text",
-              required: true
-            },
-            {
-              name: "email",
-              label: "Email Address",
-              type: "email",
-              required: true
-            },
-            {
-              name: "subject",
-              label: "Subject",
-              type: "text",
-              required: true
-            },
-            {
-              name: "message",
-              label: "Your Message",
-              type: "textarea",
-              required: true
-            }
-          ]}
-          submitText="Send Message"
-          successText="Thank you. Your message has been sent successfully."
-          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=5"
-          imageAlt="Portrait of Amit Kilaniya"
-          name="Amit Kilaniya"
-          role="Author, Student, Anchor & Debater"
         />
       </div>
     </>
