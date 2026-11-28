@@ -13,49 +13,49 @@ export default function Layout() {
           titleSerif="Kilaniya."
           imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=1"
           imageAlt="Portrait of author and debater Amit Kilaniya"
-          pagesTitle="Sections"
+          pagesTitle="16 year old Author and Enthusiast,  "
           pages={[
             {
-              label: "Home",
+              label: "",
               href: "#hero"
             },
             {
-              label: "About",
+              label: "",
               href: "#about"
             },
             {
-              label: "Philosophy",
+              label: "",
               href: "#philosophy"
             },
             {
-              label: "Books",
+              label: "",
               href: "#books"
             },
             {
-              label: "Inspirations",
+              label: "",
               href: "#inspirations"
             },
             {
-              label: "Reviews",
+              label: "",
               href: "#testimonial"
             }
           ]}
-          socialsTitle="Connect"
+          socialsTitle=""
           socials={[
             {
-              label: "Email",
+              label: "",
               href: "mailto:choudharysanaya1818@gmail.com"
             },
             {
-              label: "Phone",
+              label: "",
               href: "tel:+917726097511"
             },
             {
-              label: "Bookalooza",
+              label: "",
               href: "https://www.bookalooza.com/details/beneath-the-breath-of-earth"
             },
             {
-              label: "Sikar, Rajasthan",
+              label: "",
               href: "#about"
             }
           ]}
