@@ -49,7 +49,7 @@ const MarqueeRow = ({ text, serif, reverse, still }: { text: string; serif: bool
         key={i}
         className={cn(
           "shrink-0 whitespace-nowrap pr-[0.35em] uppercase leading-[0.92] tracking-[-0.01em]",
-          serif ? "font-serif font-normal text-muted-foreground" : "font-sans font-[800] text-foreground [font-stretch:78%]",
+          serif ? "font-serif font-normal text-muted-foreground" : "font-sans font-[700] text-foreground",
         )}
       >
         {text} ·
@@ -59,9 +59,9 @@ const MarqueeRow = ({ text, serif, reverse, still }: { text: string; serif: bool
 );
 
 const HeroShrinkSignedCard = ({
-  eyebrow = "Private aviation, Geneva",
-  title = "Aurel Vance",
-  serifTitle = "Founder and pilot",
+  eyebrow = "Author · Student · Anchor · Debater",
+  title = "AMIT KILANIYA",
+  serifTitle = "Writer, Speaker & Student from Sikar, Rajasthan",
   primaryButton = { text: "Business enquiries", href: "#contact" },
   secondaryButton,
   imageSrc = "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=1600",

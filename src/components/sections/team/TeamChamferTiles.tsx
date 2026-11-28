@@ -46,7 +46,7 @@ const TeamChamferTiles = ({ heavyTitle = "Familiar", serifTitle = "Faces", descr
             >
               <ColorBlockReveal src={item.imageSrc} alt={item.imageAlt ?? item.name} direction="right" colorClassName="bg-current" delay={(index % 4) * 0.1} className="absolute inset-0" />
               <div className="absolute bottom-0 right-0 flex max-w-[92%] flex-col items-end gap-0.5 rounded-tl-[var(--radius-image)] bg-deep px-[clamp(0.5rem,5cqi,0.875rem)] py-[clamp(0.375rem,4cqi,0.625rem)] text-right text-deep-foreground">
-                <p className="max-w-full text-[length:var(--text-small)] [overflow-wrap:anywhere] font-extrabold uppercase leading-[1.1] [font-stretch:80%]">{item.name}</p>
+                <p className="max-w-full text-[length:var(--text-small)] [overflow-wrap:anywhere] font-extrabold uppercase leading-[1.1]">{item.name}</p>
                 {item.role && <p className="max-w-full text-[length:var(--text-label)] [overflow-wrap:anywhere] uppercase leading-[1.2] tracking-[var(--label-tracking)] text-deep-foreground/60">{item.role}</p>}
               </div>
             </li>

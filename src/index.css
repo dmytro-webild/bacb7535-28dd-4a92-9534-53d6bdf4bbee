@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Onest:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -37,17 +37,17 @@
   --input: #2a2a2d;
   --ring: var(--primary-cta);
 
-  --font-heading: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-label: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-accent: "Instrument Serif", Georgia, "Times New Roman", serif;
-  --heading-weight: 800;
+  --font-label: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-accent: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --heading-weight: 700;
   --heading-tracking: -0.01em;
-  --heading-leading: 0.9;
-  --text-display: clamp(3rem, 1.8rem + 5.2vw, 6.625rem);
-  --text-h1: clamp(2.75rem, 1.6rem + 4.4vw, 5.33rem);
-  --text-h2: clamp(2rem, 1.5rem + 2.1vw, 3.25rem);
-  --text-h3: clamp(1.5rem, 1.3rem + 0.9vw, 2.17rem);
+  --heading-leading: 1.05;
+  --text-display: clamp(2.75rem, 1.8rem + 4.5vw, 6rem);
+  --text-h1: clamp(2.5rem, 1.6rem + 4vw, 5rem);
+  --text-h2: clamp(1.875rem, 1.4rem + 2vw, 3rem);
+  --text-h3: clamp(1.375rem, 1.2rem + 0.8vw, 2rem);
   --text-body-lg: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
   --text-body: clamp(0.9375rem, 0.92rem + 0.08vw, 1rem);
   --text-small: clamp(0.8125rem, 0.8rem + 0.06vw, 0.875rem);
@@ -58,7 +58,7 @@
   --gutter: clamp(1rem, 0.2rem + 3.3vw, 3.25rem);
   --max-w: 1280px;
   --container: min(100% - 2 * var(--gutter), var(--max-w));
-  --section-space: clamp(5rem, 3.9rem + 4.5vw, 8rem);
+  --section-space: clamp(4.5rem, 3.8rem + 4vw, 7.5rem);
   --gap: clamp(1rem, 0.85rem + 0.6vw, 1.5rem);
   --grid-columns: 12;
 
@@ -124,16 +124,16 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: var(--font-body);
     font-weight: 300;
     letter-spacing: 0;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Onest", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: var(--font-heading);
     font-weight: var(--heading-weight);
-    font-stretch: 78%;
+    font-stretch: 100%;
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
     text-transform: uppercase;

@@ -149,7 +149,7 @@ const TestimonialFanStack = ({ monogram, heavyTitle = "Trusted", serifTitle = "B
                 <p>{current.quote}</p>
               </blockquote>
               <figcaption className="flex flex-col items-center gap-1">
-                <p className="text-[length:var(--text-small)] font-extrabold uppercase [font-stretch:80%]">{current.name}</p>
+                <p className="text-[length:var(--text-small)] font-extrabold uppercase">{current.name}</p>
                 {current.role && <p className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] opacity-60">{current.role}</p>}
               </figcaption>
             </motion.figure>
