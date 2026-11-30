@@ -99,7 +99,7 @@ const AboutTwoVoiceStatement = ({
 
             <div className="mb-3">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent/10 border border-accent/25 text-accent text-[length:var(--text-small)] font-medium">
-                (✍🏽 Pen name of Amit Kilaniya is Naksh Kilaniya)
+                ( Pen name - Naksh Kilaniya)
               </span>
             </div>
 
