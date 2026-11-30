@@ -53,7 +53,7 @@ const AWARDS_AND_CERTIFICATES: AwardItem[] = [
   },
   {
     id: "sports-steam-1",
-    title: "Sports and AI Mechatronics in STEAM project",
+    title: " AI Mechatronics in STEAM project",
     type: "certificate",
     category: "steam",
     categoryLabel: "Sports & STEAM",
@@ -66,7 +66,7 @@ const AWARDS_AND_CERTIFICATES: AwardItem[] = [
   },
   {
     id: "sports-steam-2",
-    title: "Sports and AI Mechatronics in STEAM project",
+    title: "Sports excellence ",
     type: "medal",
     category: "steam",
     categoryLabel: "Sports & STEAM",
