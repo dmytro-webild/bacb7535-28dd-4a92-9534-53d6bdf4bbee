@@ -105,7 +105,7 @@ export default function HomePage() {
         <CertificatesPublicationSection
           heavyTitle="ACHIEVEMENT MEDALS &"
           serifTitle="Original Certificates"
-          description="A dedicated gallery displaying original photographs of sports medals, trophies, RS-CIT state IT credentials, and school leadership awards earned by Amit Kilaniya."
+          description="An elegant gallery dedicated to original photographs of sports medals, state IT certificates, and leadership honors."
         />
       </div>
 
