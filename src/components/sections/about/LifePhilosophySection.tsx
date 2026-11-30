@@ -109,6 +109,9 @@ export default function LifePhilosophySection({
                 </motion.span>
               ))}
             </h3>
+            <p className="mt-4 text-[length:var(--text-label)] font-sans font-bold uppercase tracking-widest text-accent text-center">
+              Learning with purpose. Leading with kindness. Writing with heart.
+            </p>
           </div>
 
           {description && (

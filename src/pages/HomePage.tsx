@@ -1,9 +1,10 @@
 import HeroShrinkSignedCard from "@/components/sections/hero/HeroShrinkSignedCard";
 import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceStatement";
-import LifePhilosophySection from "@/components/sections/about/LifePhilosophySection";
-import BooksSection from "@/components/sections/books/BooksSection";
-import PersonalInspirationsSection from "@/components/sections/inspirations/PersonalInspirationsSection";
 import ProcessTwoVoiceSteps from "@/components/sections/features/ProcessTwoVoiceSteps";
+import SportsAchievementsSection from "@/components/sections/sports/SportsAchievementsSection";
+import PersonalInspirationsSection from "@/components/sections/inspirations/PersonalInspirationsSection";
+import BooksSection from "@/components/sections/books/BooksSection";
+import LifePhilosophySection from "@/components/sections/about/LifePhilosophySection";
 import TestimonialFanStack from "@/components/sections/testimonial/TestimonialFanStack";
 import ContourLinesBackground from "@/components/backgrounds/ContourLinesBackground";
 import LoaderMonogramDraw from "@/components/loaders/LoaderMonogramDraw";
@@ -24,9 +25,9 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroShrinkSignedCard" data-webild-section-id="HeroShrinkSignedCard-1" data-section="hero" data-scene>
         <HeroShrinkSignedCard
           introDelay={2.6}
-          eyebrow="Author · Student · Anchor · Debater"
+          eyebrow="SST MY LIFE · AMIT KILANIYA"
           title="AMIT KILANIYA"
-          serifTitle="Student, Writer & Public Speaker from Sikar, Rajasthan"
+          serifTitle="A Journey of Learning • Leadership • Purpose"
           primaryButton={{
             text: "Explore My Journey",
             href: "#about"
@@ -38,16 +39,16 @@ export default function HomePage() {
           showAnimatedBook={true}
           marquee={[
             "Do good and have good in your life",
-            "Beneath the Breath of Earth & Statue of Unity"
+            "Learning with purpose. Leading with kindness. Writing with heart."
           ]}
         />
       </div>
 
-      {/* 2. ABOUT SECTION: Author Portrait Image on 2nd Page */}
+      {/* 2. ABOUT SECTION: Author Portrait Image & Profile on 2nd Page */}
       <div id="about" data-webild-section="AboutTwoVoiceStatement" data-webild-section-id="AboutTwoVoiceStatement-1" data-section="about">
         <AboutTwoVoiceStatement
           monogram="AK"
-          label="About the Author"
+          label="Personal Student Profile"
           text="Do good and have good in your life."
           serifWords={[
             "good",
@@ -56,68 +57,77 @@ export default function HomePage() {
           imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=2"
           imageAlt="Portrait of author Amit Kilaniya"
           authorName="Amit Kilaniya"
-          role="Author · Student · Anchor · Debater"
-          bio="Amit Kilaniya is an emerging author, public speaker, anchor, and debater from Sikar, Rajasthan. Passionate about literature, nature, and Indian national heritage, his writing reflects deep reverence for the natural world and national icons like Sardar Vallabhbhai Patel."
+          role="Student · Author · Speaker · Sports Enthusiast"
+          bio='"This is my story of learning from teachers, growing through leadership, and doing good wherever life takes me."'
           location="Sikar, Rajasthan, India"
         />
       </div>
 
-      {/* 3. ANIMATED LIFE PHILOSOPHY DISPLAY */}
-      <div id="philosophy" data-webild-section="LifePhilosophySection" data-webild-section-id="LifePhilosophySection-1" data-section="philosophy">
-        <LifePhilosophySection
-          heavyTitle="LIFE"
-          serifTitle="Philosophy & Core Motto"
-          motto="Do good and have good in your life"
-          description="The guiding ethical principle anchoring Amit Kilaniya's literature, public speaking, stage anchoring, and academic pursuits."
-        />
-      </div>
-
-      {/* 4. DEDICATED BOOKS SECTION */}
-      <div id="books" data-webild-section="BooksSection" data-webild-section-id="BooksSection-1" data-section="books">
-        <BooksSection
-          heavyTitle="DEDICATED"
-          serifTitle="Books & Publications"
-          description="Explore published literature and upcoming manuscripts by Amit Kilaniya."
-        />
-      </div>
-
-      {/* 5. SEPARATE PERSONAL INSPIRATIONS SECTION */}
-      <div id="inspirations" data-webild-section="PersonalInspirationsSection" data-webild-section-id="PersonalInspirationsSection-1" data-section="inspirations">
-        <PersonalInspirationsSection
-          heavyTitle="PERSONAL"
-          serifTitle="Inspirations & Pillars"
-          description="Core inspirations, national heritage, and academic pillars shaping Amit Kilaniya's journey."
-        />
-      </div>
-
-      {/* 6. CREATIVE JOURNEY PROCESS */}
-      <div id="process" data-webild-section="ProcessTwoVoiceSteps" data-webild-section-id="ProcessTwoVoiceSteps-1" data-section="process">
+      {/* 3. ACADEMIC & LEADERSHIP JOURNEY */}
+      <div id="journey" data-webild-section="ProcessTwoVoiceSteps" data-webild-section-id="ProcessTwoVoiceSteps-1" data-section="journey">
         <ProcessTwoVoiceSteps
-          title="Creative"
-          serifTitle="Journey"
-          description="From reflections in Sikar to published books, stage anchoring, and competitive debates."
+          title="Academic"
+          serifTitle="Journey & Leadership"
+          description="From foundational learning at Gurukripa Public School to humanities leadership at Matrix High School."
           items={[
             {
-              title: "Inspiration",
-              description: "Rooted in nature, Indian national heritage, and the visionary life of Sardar Vallabhbhai Patel."
+              title: "Gurukripa Public School",
+              description: "Baori, near Reengus — where interest in Social Science, sports, and writing grew into a lifelong passion."
             },
             {
-              title: "Composition",
-              description: "Writing evocative manuscripts including 'Beneath the Breath of Earth' and preparing 'Statue of Unity'."
+              title: "Matrix High School",
+              description: "Currently studying in Class 11, Arts & Humanities — a new stage for learning, leadership, and pursuing goals."
             },
             {
-              title: "Oratory",
-              description: "Delivering stage anchoring and debate presentations at Matrix High School and Gurukripa Public School."
+              title: "Leadership: Class Monitor",
+              description: "Served as Class Monitor in Classes 8, 9, and 10 — developing leadership, discipline, responsibility, and teamwork."
             },
             {
-              title: "Publishing",
-              description: "Sharing published literature on Bookalooza and connecting with literature students and readers."
+              title: "Academic Focus: SST",
+              description: "Deeply passionate Social Science (SST) enthusiast, debater, and public speaker."
             }
           ]}
         />
       </div>
 
-      {/* 7. TESTIMONIALS / REVIEWS: Only Sanaya Choudhary & Armaan Kansana with NO pictures */}
+      {/* 4. SPORTS AND ACHIEVEMENTS SECTION */}
+      <div id="sports" data-webild-section="SportsAchievementsSection" data-webild-section-id="SportsAchievementsSection-1" data-section="sports">
+        <SportsAchievementsSection
+          heavyTitle="SPORTS &"
+          serifTitle="Achievements"
+          description="Sports have taught me effort, discipline, resilience, and the true value of being part of a team."
+        />
+      </div>
+
+      {/* 5. TEACHERS AND PEOPLE WHO INSPIRE ME */}
+      <div id="inspirations" data-webild-section="PersonalInspirationsSection" data-webild-section-id="PersonalInspirationsSection-1" data-section="inspirations">
+        <PersonalInspirationsSection
+          heavyTitle="TEACHERS &"
+          serifTitle="People Who Inspire Me"
+          description="Guiding mentors, inspirational teachers, spiritual thinkers, and admired writers shaping Amit Kilaniya's intellect."
+        />
+      </div>
+
+      {/* 6. DEDICATED BOOKS SECTION */}
+      <div id="books" data-webild-section="BooksSection" data-webild-section-id="BooksSection-1" data-section="books">
+        <BooksSection
+          heavyTitle="DEDICATED"
+          serifTitle="Books & Publications"
+          description="Literary works by Amit Kilaniya celebrating environmental conservation and national pride."
+        />
+      </div>
+
+      {/* 7. ANIMATED LIFE PHILOSOPHY DISPLAY */}
+      <div id="philosophy" data-webild-section="LifePhilosophySection" data-webild-section-id="LifePhilosophySection-1" data-section="philosophy">
+        <LifePhilosophySection
+          heavyTitle="LIFE"
+          serifTitle="Philosophy & Motto"
+          motto="Do good and have good in your life"
+          description="The guiding ethical principle anchoring Amit Kilaniya's literature, public speaking, stage anchoring, and academic pursuits."
+        />
+      </div>
+
+      {/* 8. TESTIMONIALS / REVIEWS: Only Sanaya Choudhary & Armaan Kansana with NO pictures */}
       <div id="testimonial" data-webild-section="TestimonialFanStack" data-webild-section-id="TestimonialFanStack-1" data-section="testimonial">
         <TestimonialFanStack
           monogram="AK"
@@ -140,3 +150,4 @@ export default function HomePage() {
     </>
   );
 }
+

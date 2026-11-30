@@ -9,66 +9,62 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterTabPanel
-          titleHeavy="Amit"
-          titleSerif="Kilaniya."
+          titleHeavy="SST MY LIFE"
+          titleSerif="Amit Kilaniya."
           imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=1"
           imageAlt="Portrait of author and debater Amit Kilaniya"
-          pagesTitle="16 year old Author and Enthusiast"
+          pagesTitle="Learning • Leadership • Purpose"
           pages={[
             {
-              label: "",
-              href: "#hero"
-            },
-            {
-              label: "",
+              label: "About Profile",
               href: "#about"
             },
             {
-              label: "",
-              href: "#philosophy"
+              label: "Academic Journey",
+              href: "#journey"
             },
             {
-              label: "",
-              href: "#books"
+              label: "Sports & Certificates",
+              href: "#sports"
             },
             {
-              label: "",
+              label: "Teachers & Inspirations",
               href: "#inspirations"
             },
             {
-              label: "",
-              href: "#testimonial"
+              label: "Books & Publications",
+              href: "#books"
+            },
+            {
+              label: "Life Philosophy",
+              href: "#philosophy"
             }
           ]}
-          socialsTitle=""
+          socialsTitle="Closing Tagline"
           socials={[
             {
-              label: "",
-              href: "mailto:choudharysanaya1818@gmail.com"
-            },
-            {
-              label: "",
-              href: "tel:+917726097511"
-            },
-            {
-              label: "",
-              href: "https://www.bookalooza.com/details/beneath-the-breath-of-earth"
-            },
-            {
-              label: "",
+              label: "Learning with purpose",
               href: "#about"
+            },
+            {
+              label: "Leading with kindness",
+              href: "#journey"
+            },
+            {
+              label: "Writing with heart",
+              href: "#books"
             }
           ]}
           buttonText="Buy Book on Bookalooza"
           buttonHref="https://www.bookalooza.com/details/beneath-the-breath-of-earth"
           legal={[
             {
-              label: "Privacy Policy",
-              href: "#"
+              label: "Class 11 Arts & Humanities",
+              href: "#about"
             },
             {
-              label: "Terms of Use",
-              href: "#"
+              label: "Matrix High School",
+              href: "#about"
             }
           ]}
         />
