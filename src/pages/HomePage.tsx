@@ -27,7 +27,7 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroShrinkSignedCard" data-webild-section-id="HeroShrinkSignedCard-1" data-section="hero" data-scene>
         <HeroShrinkSignedCard
           introDelay={2.6}
-          eyebrow="SST MY LIFE · AMIT KILANIYA"
+          eyebrow="SST MY LIFE · AMIT KILANIYA (✍🏽 Pen name of Amit Kilaniya is Naksh Kilaniya)"
           title="AMIT KILANIYA"
           serifTitle="A Journey of Learning • Leadership • Purpose"
           primaryButton={{
@@ -124,7 +124,7 @@ export default function HomePage() {
         <BooksSection
           heavyTitle="DEDICATED"
           serifTitle="Books & Publications"
-          description="Literary works by Amit Kilaniya celebrating environmental conservation and national pride."
+          description="Literary works by Amit Kilaniya (✍🏽 Pen name of Amit Kilaniya is Naksh Kilaniya) celebrating environmental conservation and national pride."
         />
       </div>
 

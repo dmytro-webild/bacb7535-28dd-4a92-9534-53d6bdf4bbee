@@ -95,6 +95,9 @@ export default function GetInTouchSection({
                   <p className="text-[length:var(--text-small)] text-accent font-medium">
                     Author · Debater · Class 11 Student
                   </p>
+                  <p className="text-[length:var(--text-label)] text-accent/90 font-semibold mt-1">
+                    (✍🏽 Pen name of Amit Kilaniya is Naksh Kilaniya)
+                  </p>
                 </div>
               </div>
 
