@@ -60,7 +60,7 @@ const AWARDS_AND_CERTIFICATES: AwardItem[] = [
     year: "2023",
     dateStr: "Annual Sports Meet 2023",
     badge: "Gold Medal Winner",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796059562658-fnypo3dy.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796060115498-fv2onwlt.png",
     imageAlt: "Original photograph of Amit Kilaniya's Football Gold Medal and Award Certificate",
     photoTypeLabel: "Original Medal & Certificate Photograph",
     description: "Original photograph of the gold medal and certificate awarded for exceptional team captaincy, sportsmanship, and football tournament victory.",
