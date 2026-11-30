@@ -55,7 +55,7 @@ export default function HomePage() {
             "good",
             "life"
           ]}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796059562658-fnypo3dy.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796059562658-fnypo3dy.jpg?_wi=4"
           imageAlt="Portrait of author Amit Kilaniya"
           authorName="Amit Kilaniya"
           role=""
