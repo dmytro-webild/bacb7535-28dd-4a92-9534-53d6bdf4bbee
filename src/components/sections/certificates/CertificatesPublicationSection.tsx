@@ -82,7 +82,7 @@ const AWARDS_AND_CERTIFICATES: AwardItem[] = [
     year: "2024",
     dateStr: "State IT Certification 2024",
     badge: "Official RS-CIT Scan",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796060213881-2zdnhawn.png",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796060213881-2zdnhawn.png?_wi=2",
     imageAlt: "Original photograph scan of RS-CIT Official IT Literacy Certificate",
     photoTypeLabel: "Original Certificate Photograph",
     description: "Original photograph copy of Rajasthan State Certificate in Information Technology (RS-CIT), certifying operating systems, MS Office, and digital security.",
