@@ -40,8 +40,8 @@ export default function Layout() {
               href: "#books"
             },
             {
-              label: "Life Philosophy",
-              href: "#philosophy"
+              label: "Speaking & Inquiries",
+              href: "#contact"
             }
           ]}
           socialsTitle="Closing Tagline"
