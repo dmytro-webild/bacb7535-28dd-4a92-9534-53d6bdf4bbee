@@ -181,7 +181,7 @@ const HeroShrinkSignedCard = ({
               )}
               <ColorBlockReveal flow direction="right" colorClassName="bg-current" delay={introDelay + 0.45} inViewMargin="0px" className="mt-3 w-fit max-w-full">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-[length:var(--text-small)] font-medium text-white/95 shadow-lg">
-                  (✍🏽 Pen name of Amit Kilaniya is Naksh Kilaniya)
+                  ( ✍🏻 Pen name - Naksh Kilaniya)
                 </span>
               </ColorBlockReveal>
             </div>
