@@ -85,7 +85,7 @@ const AWARDS_AND_CERTIFICATES: AwardItem[] = [
     categoryLabel: "Anchor & Debater",
     issuer: "Matrix High School & Gurukripa Public School",
     year: "2023 - 2025",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796059562658-fnypo3dy.jpg",
     imageAlt: "Anchor and Debater award shield photograph",
     badgeBg: "bg-purple-500/10 text-purple-600 dark:text-purple-400 border-purple-500/30",
     icon: ShieldCheck,
