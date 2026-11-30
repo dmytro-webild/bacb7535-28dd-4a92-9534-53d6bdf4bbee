@@ -124,7 +124,7 @@ export default function HomePage() {
         <BooksSection
           heavyTitle="DEDICATED"
           serifTitle="Books & Publications"
-          description="Literary works by Amit Kilaniya (✍🏽 Pen name of Amit Kilaniya is Naksh Kilaniya) celebrating environmental conservation and national pride."
+          description="Literary works by Amit Kilaniya ( Pen name - Naksh Kilaniya) celebrating environmental conservation and national pride."
         />
       </div>
 
