@@ -2,6 +2,7 @@ import HeroShrinkSignedCard from "@/components/sections/hero/HeroShrinkSignedCar
 import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceStatement";
 import ProcessTwoVoiceSteps from "@/components/sections/features/ProcessTwoVoiceSteps";
 import SportsAchievementsSection from "@/components/sections/sports/SportsAchievementsSection";
+import CertificatesPublicationSection from "@/components/sections/certificates/CertificatesPublicationSection";
 import PersonalInspirationsSection from "@/components/sections/inspirations/PersonalInspirationsSection";
 import BooksSection from "@/components/sections/books/BooksSection";
 import LifePhilosophySection from "@/components/sections/about/LifePhilosophySection";
@@ -96,6 +97,15 @@ export default function HomePage() {
           heavyTitle="SPORTS &"
           serifTitle="Achievements"
           description="Sports have taught me effort, discipline, resilience, and the true value of being part of a team."
+        />
+      </div>
+
+      {/* 4B. DEDICATED ACHIEVEMENT CERTIFICATES PUBLICATION SECTION */}
+      <div id="certificates" data-webild-section="CertificatesPublicationSection" data-webild-section-id="CertificatesPublicationSection-1" data-section="certificates">
+        <CertificatesPublicationSection
+          heavyTitle="ACHIEVEMENT"
+          serifTitle="Certificates & Credentials"
+          description="Official state and school publications of sports, Information Technology (RS-CIT), and academic leadership certificates earned by Amit Kilaniya."
         />
       </div>
 
