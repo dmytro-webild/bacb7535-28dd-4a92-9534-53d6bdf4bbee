@@ -68,11 +68,15 @@ function Book3DModel() {
     // Author Name
     ctx.font = "bold 30px sans-serif";
     ctx.fillStyle = "#ffffff";
-    ctx.fillText("AMIT KILANIYA", 256, 620);
+    ctx.fillText("AMIT KILANIYA", 256, 615);
 
-    ctx.font = "16px sans-serif";
+    ctx.font = "italic 17px Georgia, serif";
+    ctx.fillStyle = "#d4af37";
+    ctx.fillText("(✍🏽 Pen name: Naksh Kilaniya)", 256, 648);
+
+    ctx.font = "15px sans-serif";
     ctx.fillStyle = "#a0aec0";
-    ctx.fillText("2025 EDITION", 256, 660);
+    ctx.fillText("2025 EDITION", 256, 680);
 
     const texture = new THREE.CanvasTexture(canvas);
     texture.needsUpdate = true;

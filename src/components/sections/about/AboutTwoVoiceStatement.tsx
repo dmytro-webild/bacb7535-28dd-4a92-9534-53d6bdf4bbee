@@ -68,6 +68,7 @@ const AboutTwoVoiceStatement = ({
                 <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-background/70 backdrop-blur-md border border-white/10">
                   <h3 className="font-sans font-bold text-[length:var(--text-body)] text-foreground">{authorName}</h3>
                   <p className="text-[length:var(--text-small)] text-accent font-medium">{role}</p>
+                  <p className="text-[length:var(--text-label)] text-accent/90 font-medium mt-1">(✍🏽 Pen name of Amit Kilaniya is Naksh Kilaniya)</p>
                   <div className="mt-2 flex items-center gap-1.5 text-[length:var(--text-label)] text-muted-foreground">
                     <MapPin className="w-3.5 h-3.5 text-accent" />
                     <span>{location}</span>
@@ -91,10 +92,16 @@ const AboutTwoVoiceStatement = ({
             </div>
 
             {label && (
-              <p className="mb-3 text-[length:var(--text-label)] font-medium uppercase leading-none tracking-[var(--label-tracking)] text-muted-foreground">
+              <p className="mb-2 text-[length:var(--text-label)] font-medium uppercase leading-none tracking-[var(--label-tracking)] text-muted-foreground">
                 {label} • A Journey of Learning • Leadership • Purpose
               </p>
             )}
+
+            <div className="mb-3">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent/10 border border-accent/25 text-accent text-[length:var(--text-small)] font-medium">
+                (✍🏽 Pen name of Amit Kilaniya is Naksh Kilaniya)
+              </span>
+            </div>
 
             {/* Core Motto Headline */}
             <h2 aria-label={text} className="mb-4 flex flex-wrap gap-y-[0.04em] text-[length:var(--text-display)] leading-[0.95] [overflow-wrap:anywhere]">

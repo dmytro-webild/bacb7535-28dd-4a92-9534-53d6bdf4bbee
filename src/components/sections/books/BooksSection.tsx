@@ -18,7 +18,7 @@ type BooksSectionProps = {
 export default function BooksSection({
   heavyTitle = "DISCOVER MY",
   serifTitle = "Published & Upcoming Books",
-  description = "Literary works by Amit Kilaniya celebrating environmental conservation, human values, and Indian national heritage.",
+  description = "Literary works by Amit Kilaniya (✍🏽 Pen name of Amit Kilaniya is Naksh Kilaniya) celebrating environmental conservation, human values, and Indian national heritage.",
   ariaLabel = "Books section",
   className,
 }: BooksSectionProps) {
