@@ -39,7 +39,7 @@ export interface AwardItem {
 const AWARDS_AND_CERTIFICATES: AwardItem[] = [
   {
     id: "medal-football-gold",
-    title: "Football Championship Gold Medal & Certificate",
+    title: "Sof participation Certificate",
     type: "medal",
     category: "medals",
     categoryLabel: "SOF (NSO & ISSO) Participation",
