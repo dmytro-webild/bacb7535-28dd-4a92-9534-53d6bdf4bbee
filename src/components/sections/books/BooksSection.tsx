@@ -137,7 +137,7 @@ export default function BooksSection({
                 Statue of Unity
               </h3>
               <p className="text-[length:var(--text-body)] leading-relaxed text-muted-foreground mb-6 flex-grow">
-                A tribute to Sardar Vallabhbhai Patel and his vision for India. This upcoming work honors the courage, unity, and timeless legacy of the Iron Man of India.
+                A forthcoming writing project celebrating a landmark of India and the spirit of national pride. Dedicated to the vision and legacy of Sardar Vallabhbhai Patel.
               </p>
 
               {/* Status Indicator */}

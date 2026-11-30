@@ -4,7 +4,7 @@ import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import ColorBlockReveal from "@/components/animation/ColorBlockReveal";
 import Media from "@/components/kit/Media";
-import { MapPin, GraduationCap, Award, BookOpen } from "lucide-react";
+import { MapPin, GraduationCap, BookOpen, Heart } from "lucide-react";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -27,14 +27,14 @@ const clean = (word: string) => word.toLowerCase().replace(/[^\p{L}\p{N}]/gu, ""
 
 const AboutTwoVoiceStatement = ({
   monogram = "AK",
-  label = "About the Author",
+  label = "Personal Student Profile",
   text = "Do good and have good in your life.",
   serifWords = ["good", "life"],
   imageSrc = "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1795881276630-loly6tfu.jpg?_wi=2",
   imageAlt = "Portrait of Amit Kilaniya",
   authorName = "Amit Kilaniya",
-  role = "Author · Student · Anchor · Debater",
-  bio = "Amit Kilaniya is an emerging author, public speaker, anchor, and debater from Sikar, Rajasthan. Passionate about literature, nature, and Indian national heritage, his writing reflects deep reverence for the natural world and national icons like Sardar Vallabhbhai Patel.",
+  role = "Student · Author · Speaker · Sports Enthusiast",
+  bio = '"This is my story of learning from teachers, growing through leadership, and doing good wherever life takes me."',
   location = "Sikar, Rajasthan, India",
   ariaLabel,
   className,
@@ -77,27 +77,27 @@ const AboutTwoVoiceStatement = ({
             </div>
           )}
 
-          {/* Biography & Philosophy Column */}
+          {/* Biography & Profile Details Column */}
           <div className={cn("flex flex-col text-left", imageSrc ? "lg:col-span-7" : "lg:col-span-12 items-center text-center")}>
-            {monogram && (
-              <motion.p
-                initial={reduce ? false : { opacity: 0 }}
-                whileInView={{ opacity: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: kit.base, ease: kit.ease }}
-                className="mb-2 font-serif text-[length:var(--text-h3)] italic leading-none opacity-80 text-accent"
-              >
-                {monogram}
-              </motion.p>
-            )}
+            <div className="flex items-center gap-2 mb-2">
+              {monogram && (
+                <span className="font-serif text-[length:var(--text-h3)] italic leading-none text-accent">
+                  {monogram}
+                </span>
+              )}
+              <span className="text-[length:var(--text-label)] font-bold uppercase tracking-widest text-accent/80 px-2.5 py-0.5 rounded-full bg-accent/10 border border-accent/20">
+                SST MY LIFE
+              </span>
+            </div>
+
             {label && (
-              <p className="mb-4 text-[length:var(--text-label)] font-medium uppercase leading-none tracking-[var(--label-tracking)] text-muted-foreground">
-                {label}
+              <p className="mb-3 text-[length:var(--text-label)] font-medium uppercase leading-none tracking-[var(--label-tracking)] text-muted-foreground">
+                {label} • A Journey of Learning • Leadership • Purpose
               </p>
             )}
 
             {/* Core Motto Headline */}
-            <h2 aria-label={text} className="mb-6 flex flex-wrap gap-y-[0.04em] text-[length:var(--text-display)] leading-[0.95] [overflow-wrap:anywhere]">
+            <h2 aria-label={text} className="mb-4 flex flex-wrap gap-y-[0.04em] text-[length:var(--text-display)] leading-[0.95] [overflow-wrap:anywhere]">
               {text.split(" ").map((word, i, words) => {
                 const serif = marks.includes(clean(word));
                 return (
@@ -110,36 +110,38 @@ const AboutTwoVoiceStatement = ({
               })}
             </h2>
 
-            {/* Bio Details */}
-            {bio && (
-              <p className="text-[length:var(--text-body)] leading-relaxed text-muted-foreground max-w-[36ch] mb-8">
-                {bio}
-              </p>
-            )}
+            {/* Introduction Quote */}
+            <p className="text-[length:var(--text-body)] font-serif italic leading-relaxed text-foreground max-w-[42ch] mb-6 p-4 rounded-xl bg-card/40 border border-accent/20">
+              {bio}
+            </p>
 
-            {/* Key Academic & Career Pillars */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-border/40">
+            {/* Profile Info Cards */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
               <div className="flex items-start gap-3 p-3 rounded-lg bg-card/40 border border-border/30">
                 <GraduationCap className="w-5 h-5 text-accent shrink-0 mt-0.5" />
                 <div>
-                  <p className="text-[length:var(--text-small)] font-bold text-foreground">Matrix High School</p>
-                  <p className="text-[length:var(--text-label)] text-muted-foreground">Present School · Sikar, Rajasthan</p>
+                  <p className="text-[length:var(--text-small)] font-bold text-foreground">Class 11 – Arts & Humanities</p>
+                  <p className="text-[length:var(--text-label)] text-muted-foreground">Current Academic Level · Matrix High School</p>
                 </div>
               </div>
               <div className="flex items-start gap-3 p-3 rounded-lg bg-card/40 border border-border/30">
                 <BookOpen className="w-5 h-5 text-accent shrink-0 mt-0.5" />
                 <div>
-                  <p className="text-[length:var(--text-small)] font-bold text-foreground">Gurukripa Public School</p>
-                  <p className="text-[length:var(--text-label)] text-muted-foreground">Baori, near Reengus, Sikar</p>
+                  <p className="text-[length:var(--text-small)] font-bold text-foreground">SST Enthusiast</p>
+                  <p className="text-[length:var(--text-label)] text-muted-foreground">Social Science & Political Science Passion</p>
                 </div>
               </div>
-              <div className="flex items-start gap-3 p-3 rounded-lg bg-card/40 border border-border/30 sm:col-span-2">
-                <Award className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-                <div>
-                  <p className="text-[length:var(--text-small)] font-bold text-foreground">Public Speaking & Stage Anchoring</p>
-                  <p className="text-[length:var(--text-label)] text-muted-foreground">Recognized debater and anchor across regional and academic forums</p>
-                </div>
+            </div>
+
+            {/* Values Statement Box */}
+            <div className="p-4 rounded-xl bg-card/60 border border-border/40 relative overflow-hidden">
+              <div className="flex items-center gap-2 mb-2 text-accent">
+                <Heart className="w-4 h-4 fill-accent/20" />
+                <span className="text-[length:var(--text-label)] font-bold uppercase tracking-wider">Personal Values & Reverence</span>
               </div>
+              <p className="text-[length:var(--text-small)] leading-relaxed text-muted-foreground italic">
+                &ldquo;I appreciate talented performers, participants, craftsmen and craftswomen, talented boys and girls, senior scholars, professors, and all teachers who share their knowledge and make a positive difference. I salute the people who contribute to our India&apos;s pride.&rdquo;
+              </p>
             </div>
           </div>
         </div>
