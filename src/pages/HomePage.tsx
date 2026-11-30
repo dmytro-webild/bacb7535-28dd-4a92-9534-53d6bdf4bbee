@@ -57,7 +57,7 @@ export default function HomePage() {
           imageSrc="https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796059562658-fnypo3dy.jpg"
           imageAlt="Portrait of author Amit Kilaniya"
           authorName="Amit Kilaniya"
-          role="Student · Author · Speaker · Sports Enthusiast"
+          role=""
           bio='"This is my story of learning from teachers, growing through leadership, and doing good wherever life takes me."'
           location="Sikar, Rajasthan, India"
         />
