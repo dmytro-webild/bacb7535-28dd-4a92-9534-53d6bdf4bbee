@@ -7,6 +7,7 @@ import PersonalInspirationsSection from "@/components/sections/inspirations/Pers
 import BooksSection from "@/components/sections/books/BooksSection";
 import LifePhilosophySection from "@/components/sections/about/LifePhilosophySection";
 import TestimonialFanStack from "@/components/sections/testimonial/TestimonialFanStack";
+import GetInTouchSection from "@/components/sections/contact/GetInTouchSection";
 import ContourLinesBackground from "@/components/backgrounds/ContourLinesBackground";
 import LoaderMonogramDraw from "@/components/loaders/LoaderMonogramDraw";
 
@@ -157,7 +158,15 @@ export default function HomePage() {
           ]}
         />
       </div>
+
+      {/* 9. GET IN TOUCH & SPEAKING INQUIRIES SECTION */}
+      <div id="contact" data-webild-section="GetInTouchSection" data-webild-section-id="GetInTouchSection-1" data-section="contact">
+        <GetInTouchSection
+          heavyTitle="GET IN TOUCH &"
+          serifTitle="Speaking Inquiries"
+          description="Whether you are a reader, educator, student, or fellow collaborator, feel free to reach out for speaking engagements, literary discussions, or academic inquiries."
+        />
+      </div>
     </>
   );
 }
-
