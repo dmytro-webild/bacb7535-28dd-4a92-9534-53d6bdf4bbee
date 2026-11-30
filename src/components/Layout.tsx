@@ -24,8 +24,12 @@ export default function Layout() {
               href: "#journey"
             },
             {
-              label: "Sports & Certificates",
+              label: "Sports & Athletics",
               href: "#sports"
+            },
+            {
+              label: "Achievement Certificates",
+              href: "#certificates"
             },
             {
               label: "Teachers & Inspirations",
