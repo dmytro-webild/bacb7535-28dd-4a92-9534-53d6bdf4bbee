@@ -100,12 +100,12 @@ export default function HomePage() {
         />
       </div>
 
-      {/* 4B. DEDICATED ACHIEVEMENT CERTIFICATES PUBLICATION SECTION */}
+      {/* 4B. DEDICATED ACHIEVEMENT CERTIFICATES & MEDALS PHOTOGRAPH SECTION */}
       <div id="certificates" data-webild-section="CertificatesPublicationSection" data-webild-section-id="CertificatesPublicationSection-1" data-section="certificates">
         <CertificatesPublicationSection
-          heavyTitle="ACHIEVEMENT"
-          serifTitle="Certificates & Credentials"
-          description="Official state and school publications of sports, Information Technology (RS-CIT), and academic leadership certificates earned by Amit Kilaniya."
+          heavyTitle="ACHIEVEMENT MEDALS &"
+          serifTitle="Original Certificates"
+          description="A dedicated gallery displaying original photographs of sports medals, trophies, RS-CIT state IT credentials, and school leadership awards earned by Amit Kilaniya."
         />
       </div>
 
