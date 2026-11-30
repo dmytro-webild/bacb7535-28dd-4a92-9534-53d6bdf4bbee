@@ -267,7 +267,7 @@ export default function TuitionAvailabilitySection({
               <Tuition3DBooksCanvas className="h-[280px] w-full" />
               <div className="p-4 text-center border-t border-border/40 bg-card/80">
                 <p className="text-xs text-muted-foreground font-serif italic">
-                  Interactive 3D Stack of Academic Books & Mentorship Learning Modules
+                  To Enquire , call 
                 </p>
               </div>
             </motion.div>
