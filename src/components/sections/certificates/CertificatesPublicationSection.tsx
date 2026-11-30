@@ -54,7 +54,7 @@ const AWARDS_AND_CERTIFICATES: AwardItem[] = [
     title: "Football Championship Gold Medal & Certificate",
     type: "medal",
     category: "medals",
-    categoryLabel: "Sports Gold Medal & Certificate",
+    categoryLabel: "Sof (NSO and isso) participation certificate ",
     issuer: "Gurukripa Public School",
     location: "Baori, Reengus, Sikar",
     year: "2023",
