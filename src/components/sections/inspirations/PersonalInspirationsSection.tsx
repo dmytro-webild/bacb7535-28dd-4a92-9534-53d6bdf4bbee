@@ -19,7 +19,7 @@ const inspirations = [
     icon: Award,
     category: "Favourite Teacher & Guide",
     title: "Mr Yuvraj Singh",
-    description: "Favourite teacher and guiding inspiration in Social Science at Gurukripa Public School. Respectfully called the “SST God of Gurukripa.”",
+    description: "Favourite teacher and guiding inspiration in Social Science at Gurukripa Public School.",
     accentColor: "border-sky-500/40 text-sky-400 bg-sky-500/10",
   },
   {
