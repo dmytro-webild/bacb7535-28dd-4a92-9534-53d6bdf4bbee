@@ -40,6 +40,10 @@ export default function Layout() {
               href: "#books"
             },
             {
+              label: "Tuition Availability",
+              href: "#tuition"
+            },
+            {
               label: "Speaking & Inquiries",
               href: "#contact"
             }

@@ -7,6 +7,7 @@ import PersonalInspirationsSection from "@/components/sections/inspirations/Pers
 import BooksSection from "@/components/sections/books/BooksSection";
 import LifePhilosophySection from "@/components/sections/about/LifePhilosophySection";
 import TestimonialFanStack from "@/components/sections/testimonial/TestimonialFanStack";
+import TuitionAvailabilitySection from "@/components/sections/tuition/TuitionAvailabilitySection";
 import GetInTouchSection from "@/components/sections/contact/GetInTouchSection";
 import ContourLinesBackground from "@/components/backgrounds/ContourLinesBackground";
 import LoaderMonogramDraw from "@/components/loaders/LoaderMonogramDraw";
@@ -156,6 +157,17 @@ export default function HomePage() {
               role: "Literature Student"
             }
           ]}
+        />
+      </div>
+
+      {/* 8B. TUITION AVAILABILITY SECTION: LEARNING BEYOND THE CLASSROOM */}
+      <div id="tuition" data-webild-section="TuitionAvailabilitySection" data-webild-section-id="TuitionAvailabilitySection-1" data-section="tuition">
+        <TuitionAvailabilitySection
+          heavyTitle="LEARNING BEYOND THE CLASSROOM"
+          serifTitle="Academic Guidance & Personalised Learning"
+          subtitle="Explore opportunities for academic guidance and personalised learning."
+          initialStatus="open"
+          contactNumber="+91 77260 97511"
         />
       </div>
 
