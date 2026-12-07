@@ -3,7 +3,7 @@ import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceSta
 import ProcessTwoVoiceSteps from "@/components/sections/features/ProcessTwoVoiceSteps";
 import SportsAchievementsSection from "@/components/sections/sports/SportsAchievementsSection";
 import CertificatesPublicationSection from "@/components/sections/certificates/CertificatesPublicationSection";
-import LiquidGlassCarouselSection from "@/components/sections/gallery/LiquidGlassCarouselSection";
+import ExpandingPhotoPanelsSection from "@/components/sections/gallery/ExpandingPhotoPanelsSection";
 import PersonalInspirationsSection from "@/components/sections/inspirations/PersonalInspirationsSection";
 import BrotherChaitanyaSection from "@/components/sections/about/BrotherChaitanyaSection";
 import BooksSection from "@/components/sections/books/BooksSection";
@@ -113,12 +113,12 @@ export default function HomePage() {
         />
       </div>
 
-      {/* 4C. INTERACTIVE LIQUID GLASS CAROUSEL SECTION */}
-      <div id="highlights" data-webild-section="LiquidGlassCarouselSection" data-webild-section-id="LiquidGlassCarouselSection-1" data-section="highlights">
-        <LiquidGlassCarouselSection
+      {/* 4C. INTERACTIVE EXPANDING PHOTO PANELS GALLERY SECTION */}
+      <div id="highlights" data-webild-section="ExpandingPhotoPanelsSection" data-webild-section-id="ExpandingPhotoPanelsSection-1" data-section="highlights">
+        <ExpandingPhotoPanelsSection
           heavyTitle="JOURNEY & HIGHLIGHTS"
-          serifTitle="Liquid Glass Visual Lens"
-          description="Photos bend and split into vibrant color through an interactive liquid glass lens, showcasing key moments of Amit Kilaniya's life and achievements."
+          serifTitle="Expanding Photo Panels"
+          description="Photos shown as tall interactive panels that open wide when visitors click them, showcasing key moments of Amit Kilaniya's life and achievements."
         />
       </div>
 
