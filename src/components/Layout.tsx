@@ -56,7 +56,7 @@ export default function Layout() {
               href: "#contact"
             }
           ]}
-          socialsTitle="Closing Tagline"
+          socialsTitle="Amit kilaniya "
           socials={[
             {
               label: "Learning with purpose",
