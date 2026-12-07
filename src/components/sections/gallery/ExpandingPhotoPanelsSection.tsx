@@ -31,10 +31,10 @@ const defaultItems: ExpandingPanelItem[] = [
     imageAlt: "Amit Kilaniya receiving anchor and debater award",
   },
   {
-    imageSrc: "https://img.b2bpic.net/free-photo/hard-cover-book_1101-915.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/nice-book-with-rolled-up-pages_23-2147767658.jpg",
     title: "Beneath the Breath of Earth",
     description: "Published Book on Environmental Conservation & Nature",
-    imageAlt: "Hard cover book",
+    imageAlt: "Nice book with rolled up pages",
   },
   {
     imageSrc: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796060222474-2tumr9aj.png",
