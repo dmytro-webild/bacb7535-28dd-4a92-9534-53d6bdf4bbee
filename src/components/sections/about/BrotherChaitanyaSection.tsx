@@ -30,8 +30,8 @@ export default function BrotherChaitanyaSection({
   relationship = "Considered a Brother by Amit Kilaniya",
   quote = '"A true brother is a constant companion in growth, a strength in times of challenge, and a lifelong pillar of support."',
   description = "Chaitanya Jaat is considered a brother by Amit Kilaniya. Built on strong mutual respect, shared principles, and constant encouragement, their brotherhood remains a vital part of Amit's life, academic journey, and personal values.",
-  imageSrc = "photo://portrait photo of Chaitanya Jaat, brother of Amit Kilaniya",
-  imageAlt = "Portrait of Chaitanya Jaat, brother to Amit Kilaniya",
+  imageSrc = "https://img.b2bpic.net/free-photo/close-up-young-man-gesturing-isolated_176474-43863.jpg",
+  imageAlt = "Close up on young man gesturing isolated",
   ariaLabel = "Chaitanya Jaat brother section",
   className,
 }: BrotherChaitanyaSectionProps) {
