@@ -36,6 +36,10 @@ export default function Layout() {
               href: "#inspirations"
             },
             {
+              label: "Brother Chaitanya Jaat",
+              href: "#brother"
+            },
+            {
               label: "Books & Publications",
               href: "#books"
             },
