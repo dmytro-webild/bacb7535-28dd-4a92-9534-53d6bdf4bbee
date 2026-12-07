@@ -43,10 +43,10 @@ const defaultItems: LiquidGlassItem[] = [
     alt: "Amit Kilaniya receiving anchor and debater award",
   },
   {
-    image: "photo://original book cover of Beneath the Breath of Earth",
+    image: "https://img.b2bpic.net/free-photo/hard-cover-book_1101-915.jpg",
     title: "Beneath the Breath of Earth",
     subtitle: "Published Book on Environmental Conservation & Nature",
-    alt: "Original book cover of Beneath the Breath of Earth",
+    alt: "Hard cover book",
   },
   {
     image: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796060222474-2tumr9aj.png",
