@@ -3,6 +3,7 @@ import AboutTwoVoiceStatement from "@/components/sections/about/AboutTwoVoiceSta
 import ProcessTwoVoiceSteps from "@/components/sections/features/ProcessTwoVoiceSteps";
 import SportsAchievementsSection from "@/components/sections/sports/SportsAchievementsSection";
 import CertificatesPublicationSection from "@/components/sections/certificates/CertificatesPublicationSection";
+import LiquidGlassCarouselSection from "@/components/sections/gallery/LiquidGlassCarouselSection";
 import PersonalInspirationsSection from "@/components/sections/inspirations/PersonalInspirationsSection";
 import BrotherChaitanyaSection from "@/components/sections/about/BrotherChaitanyaSection";
 import BooksSection from "@/components/sections/books/BooksSection";
@@ -109,6 +110,15 @@ export default function HomePage() {
           heavyTitle="ACHIEVEMENT MEDALS &"
           serifTitle="Original Certificates"
           description="An elegant gallery dedicated to original photographs of sports medals, state IT certificates, and leadership honors."
+        />
+      </div>
+
+      {/* 4C. INTERACTIVE LIQUID GLASS CAROUSEL SECTION */}
+      <div id="highlights" data-webild-section="LiquidGlassCarouselSection" data-webild-section-id="LiquidGlassCarouselSection-1" data-section="highlights">
+        <LiquidGlassCarouselSection
+          heavyTitle="JOURNEY & HIGHLIGHTS"
+          serifTitle="Liquid Glass Visual Lens"
+          description="Photos bend and split into vibrant color through an interactive liquid glass lens, showcasing key moments of Amit Kilaniya's life and achievements."
         />
       </div>
 
