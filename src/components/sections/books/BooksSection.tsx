@@ -53,8 +53,8 @@ export default function BooksSection({
             {/* Cover & Media Thumbnail */}
             <div className="relative aspect-[4/3] w-full overflow-hidden bg-background/80">
               <Media
-                src="https://img.b2bpic.net/free-photo/books-arrangement-top-view_23-2148898288.jpg"
-                alt="Original cover of Beneath the Breath of Earth"
+                src="https://img.b2bpic.net/free-photo/beautiful-landscape-from-magazine-coming-life_23-2151158494.jpg"
+                alt="Beautiful landscape from magazine coming to life"
                 loading="lazy"
                 decoding="async"
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
