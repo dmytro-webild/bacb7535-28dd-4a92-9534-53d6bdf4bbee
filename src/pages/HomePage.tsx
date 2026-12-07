@@ -4,6 +4,7 @@ import ProcessTwoVoiceSteps from "@/components/sections/features/ProcessTwoVoice
 import SportsAchievementsSection from "@/components/sections/sports/SportsAchievementsSection";
 import CertificatesPublicationSection from "@/components/sections/certificates/CertificatesPublicationSection";
 import PersonalInspirationsSection from "@/components/sections/inspirations/PersonalInspirationsSection";
+import BrotherChaitanyaSection from "@/components/sections/about/BrotherChaitanyaSection";
 import BooksSection from "@/components/sections/books/BooksSection";
 import LifePhilosophySection from "@/components/sections/about/LifePhilosophySection";
 import TestimonialFanStack from "@/components/sections/testimonial/TestimonialFanStack";
@@ -117,6 +118,17 @@ export default function HomePage() {
           heavyTitle="TEACHERS &"
           serifTitle="People Who Inspire Me"
           description="Guiding mentors, inspirational teachers, spiritual thinkers, and admired writers shaping Amit Kilaniya's intellect."
+        />
+      </div>
+
+      {/* 5B. CHAITANYA JAAT - BROTHERHOOD SECTION */}
+      <div id="brother" data-webild-section="BrotherChaitanyaSection" data-webild-section-id="BrotherChaitanyaSection-1" data-section="brother">
+        <BrotherChaitanyaSection
+          heavyTitle="BROTHER &"
+          serifTitle="Cherished Bond"
+          badge="Brotherhood & Support"
+          name="Chaitanya Jaat"
+          relationship="Considered a Brother by Amit Kilaniya"
         />
       </div>
 
