@@ -43,10 +43,10 @@ const defaultItems: LiquidGlassItem[] = [
     alt: "Amit Kilaniya receiving anchor and debater award",
   },
   {
-    image: "photo://nature forest environmental book cover beneath the breath of earth",
+    image: "https://img.b2bpic.net/free-photo/trees-forest-backgrounds_23-2148914430.jpg",
     title: "Beneath the Breath of Earth",
     subtitle: "Published Book on Environmental Conservation & Nature",
-    alt: "Beneath the Breath of Earth book theme photo",
+    alt: "Trees and forest backgrounds",
   },
   {
     image: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796060222474-2tumr9aj.png",
@@ -67,10 +67,10 @@ const defaultItems: LiquidGlassItem[] = [
     alt: "Chaitanya Jaat photograph",
   },
   {
-    image: "photo://statue of unity monument national pride sunset india",
+    image: "https://img.b2bpic.net/free-photo/books-arrangement-top-view_23-2148898288.jpg",
     title: "Statue of Unity Literature",
     subtitle: "Upcoming Book Celebrating Sardar Patel & National Heritage",
-    alt: "Statue of Unity theme photo",
+    alt: "statue of unity monument national pride sunset india",
   },
 ];
 
