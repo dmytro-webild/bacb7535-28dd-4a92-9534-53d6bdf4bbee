@@ -53,7 +53,7 @@ export default function BooksSection({
             {/* Cover & Media Thumbnail */}
             <div className="relative aspect-[4/3] w-full overflow-hidden bg-background/80">
               <Media
-                src="https://img.b2bpic.net/free-photo/books-arrangement-top-view_23-2148898288.jpg"
+                src="photo://original book cover of Beneath the Breath of Earth"
                 alt="Original cover of Beneath the Breath of Earth"
                 loading="lazy"
                 decoding="async"

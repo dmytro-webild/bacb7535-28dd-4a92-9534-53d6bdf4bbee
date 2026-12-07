@@ -43,22 +43,16 @@ const defaultItems: LiquidGlassItem[] = [
     alt: "Amit Kilaniya receiving anchor and debater award",
   },
   {
-    image: "https://img.b2bpic.net/free-photo/trees-forest-backgrounds_23-2148914430.jpg",
+    image: "photo://original book cover of Beneath the Breath of Earth",
     title: "Beneath the Breath of Earth",
     subtitle: "Published Book on Environmental Conservation & Nature",
-    alt: "Trees and forest backgrounds",
+    alt: "Original book cover of Beneath the Breath of Earth",
   },
   {
     image: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796060222474-2tumr9aj.png",
     title: "Sports Excellence & Medals",
     subtitle: "Athletic Discipline, Teamwork & Honor Medals",
     alt: "Sports excellence medal photograph",
-  },
-  {
-    image: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796060213881-2zdnhawn.png?_wi=2",
-    title: "AI Mechatronics & STEAM",
-    subtitle: "SOF Science Olympiad & STEAM Project Recognition",
-    alt: "AI Mechatronics STEAM project certificate photograph",
   },
   {
     image: "https://storage.googleapis.com/webild/users/user_3KTlJZpO6nhUAMvwJsYhqfnylYn/uploaded-1796667342557-uzbcmlka.jpg",
