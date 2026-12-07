@@ -32,6 +32,10 @@ export default function Layout() {
               href: "#certificates"
             },
             {
+              label: "Visual Lens Highlights",
+              href: "#highlights"
+            },
+            {
               label: "Teachers & Inspirations",
               href: "#inspirations"
             },
