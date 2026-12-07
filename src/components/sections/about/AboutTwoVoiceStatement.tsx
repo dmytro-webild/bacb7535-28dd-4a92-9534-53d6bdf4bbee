@@ -68,7 +68,7 @@ const AboutTwoVoiceStatement = ({
                 <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-background/70 backdrop-blur-md border border-white/10">
                   <h3 className="font-sans font-bold text-[length:var(--text-body)] text-foreground">{authorName}</h3>
                   <p className="text-[length:var(--text-small)] text-accent font-medium">{role}</p>
-                  <p className="text-[length:var(--text-label)] text-accent/90 font-medium mt-1">(✍🏽 Pen name of Amit Kilaniya is Naksh Kilaniya)</p>
+                  <p className="text-[length:var(--text-label)] text-accent/90 font-medium mt-1">(Pen name - Naksh Kilaniya)</p>
                   <div className="mt-2 flex items-center gap-1.5 text-[length:var(--text-label)] text-muted-foreground">
                     <MapPin className="w-3.5 h-3.5 text-accent" />
                     <span>{location}</span>
